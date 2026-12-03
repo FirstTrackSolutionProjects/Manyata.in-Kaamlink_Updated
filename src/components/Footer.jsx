@@ -36,27 +36,27 @@ const OFFICE_LOCATIONS = [
   {
     name: "Registered Office",
     address: "Dagarapada, Khaira, Baleswar, Odisha – 756047",
-    phones: ["+91 8114721300", "+91 9827951364"],
+    phones: ["+91 8114721300", "+91 9827951364", "+91 7077720111"],
   },
   {
     name: "Head Office",
     address: "College Square, Soro, Balasore, Odisha – 756045",
-    phones: ["+91 9827951364", "+91 8114721300"],
+    phones: ["+91 9827951364", "+91 8114721300", "+91 7077720111"],
   },
   {
     name: "Corporate Office",
     address: "Saheed Nagar, Bhubaneswar, Odisha – 751007",
-    phones: ["+91 8114721300", "+91 9827951364"],
+    phones: ["+91 8114721300", "+91 9827951364", "+91 7077720111"],
   },
   {
     name: "Rourkela Branch",
     address: "Bisra Road, near Arundhati Jewellers, Rourkela, Sundargarh, Odisha – 770036",
-    phones: ["+91 9827951364", "+91 8114721300"],
+    phones: ["+91 9827951364", "+91 8114721300", "+91 7077720111"],
   },
   {
     name: "Kolkata Branch",
     address: "Baruipur, near HP Petrol Pump, Kolkata, West Bengal – 700144",
-    phones: ["+91 9827951364", "+91 8114721300"],
+    phones: ["+91 9827951364", "+91 8114721300", "+91 7077720111"],
     email: "info@manyata.in",
   },
 ];
